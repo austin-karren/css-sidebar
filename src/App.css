@@ -1,5 +1,5 @@
 .App {
-  background-color:#17171c;
+  background-color:#1a1a1a;
   min-height: 100vh;
   color: #c6c6c6;
 }
@@ -29,14 +29,14 @@ body::-webkit-scrollbar-thumb {
   --text-primary: #b6b6b6;
   --text-secondary: #ececec;
   --text-colored: #ff8726;
-  --bg-primary: #17171c;
-  --bg-secondary: #141418;
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #070707;
   --transition-speed: 500ms;
 }
 
 main {
   margin-left: 5rem;
-  padding: 1rem;
+  /* padding: 1rem; */
 }
 
 main>h1 {
